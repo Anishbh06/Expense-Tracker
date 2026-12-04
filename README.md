@@ -2,7 +2,7 @@
 
 A full-featured personal finance web app built with Django. Track one-time and recurring expenses, monitor income, visualize spending patterns, and convert currencies — all in one responsive dashboard.
 
-🌐 **Live App:** [https://Anishbh06.pythonanywhere.com](https://Anishbh06.pythonanywhere.com) &nbsp;|&nbsp; 🐙 **GitHub:** [Expense-Tracker](https://github.com/Anishbh06/Expense-Tracker)
+The free PythonAnywhere deployment has expired, so run it locally (below).
 
 ---
 
@@ -95,3 +95,15 @@ Expense-Tracker/
 ## Contact
 
 **Anish** — [anishbharish@gmail.com](mailto:anishbharish@gmail.com)
+
+## Tests
+
+```bash
+python manage.py test
+```
+
+The tests cover login protection on the main pages and the rule that one user cannot edit or delete another user's expense.
+
+## Configuration
+
+`DJANGO_SECRET_KEY` sets the secret key and `DJANGO_DEBUG=1` turns on debug mode. The secret key used to be hard-coded in `settings.py`; it now comes from the environment.
